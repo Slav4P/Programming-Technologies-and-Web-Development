@@ -1,0 +1,60 @@
+[
+    {
+        "id": 1,
+        "img": "img/santorini.jpg",
+        "name": "Санторини",
+        "country": "greece",
+        "date": "2020-01-20",
+        "favorite": false
+    },
+    {
+        "id": 2,
+        "img": "img/braies-lake.avif",
+        "name": "Озеро Брайес",
+        "country": "italy",
+        "date": "2020-01-20",
+        "favorite": false
+    },
+    {
+        "id": 3,
+        "name": "Париж",
+        "country": "france",
+        "date": "2020-01-20",
+        "favorite": false
+    },
+    {
+        "id": 4,
+        "name": "Мальдивы",
+        "country": "maldives",
+        "date": "2020-01-20",
+        "favorite": false
+    },
+    {
+        "id": 5,
+        "name": "Гранд-Каньон",
+        "country": "usa",
+        "date": "2020-01-20",
+        "favorite": false
+    },
+    {
+        "id": 6,
+        "name": "Фудзи",
+        "country": "japan",
+        "date": "2020-01-20",
+        "favorite": false
+    },
+    {
+        "id": 7,
+        "name": "Рим",
+        "country": "italy",
+        "date": "2020-01-20",
+        "favorite": false
+    },
+    {
+        "id": 8,
+        "name": "Озеро Комо",
+        "country": "italy",
+        "date": "2020-01-20",
+        "favorite": false
+    }
+]

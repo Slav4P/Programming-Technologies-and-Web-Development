@@ -1,0 +1,83 @@
+*, *::before, *::after {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+li {
+    list-style-type: none;  
+}
+
+header {
+    display: flex;
+    width: 100%;
+}
+
+main {
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    grid-template-columns: repeat(2, auto);
+}
+
+.travel-map {
+    grid-row: span 2;
+}
+
+.logo {
+    color: white;
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    grid-template-rows: repeat(2, auto);
+    place-items: center center;
+    row-gap: none;
+    margin-bottom: 30px;
+}
+
+.logo__image {
+    height: 50px;
+    grid-row: span 2;
+}
+
+.body {
+    display: flex;
+    width: 100vw;
+    height: 100vh;
+}
+
+.sidebar {
+    background-color: rgb(0, 0, 51);
+    height: 100vh;
+}
+
+.sidebar__menu {
+    list-style-type: none;
+}
+
+.menu__item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 1rem;
+    font-family: sans-serif;
+    color: white;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+.menu__item:hover {
+    background-color: rgb(42, 81, 255);
+    border-radius: 10px;
+}
+
+.menu__item_active {
+    background-color: rgb(42, 81, 255);
+    border-radius: 10px;
+}
+
+.place__img {
+    height: 200px;
+}
+
+.place-card {
+    display: flex;
+}
