@@ -16,12 +16,10 @@ export default function App() {
         <img className='place__img' src={image.img} alt=''></img>
         <h4 className='place__title'>{image.name}</h4>
         <p className='place__country'>{image.country}</p>
-        <button type='button'>test</button>
+        <button className='place__favorite' type='button'>fav</button>
       </div>
     </li>
   );
-
-  
 
   return (
     <div className='body'>
