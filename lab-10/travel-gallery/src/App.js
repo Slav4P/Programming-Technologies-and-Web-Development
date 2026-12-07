@@ -1,4 +1,5 @@
 import './App.css';
+import { useState } from 'react';
 import images from './images.json';
 import Sidebar from "./components/Sidebar";
 import SearchBar from './components/SearchBar';
@@ -6,9 +7,16 @@ import AddPhotoButton from './components/AddPhotoButton';
 import CategoryTabs from './components/CategoryTabs';
 import TravelMap from './components/TravelMap';
 
-export default function App() {
 
-  const imageItems = images.map(image => 
+export default function App() {
+  const [search, setSearch] = useState('');
+  const [country, setCountry] = useState('');
+
+  const filteredImages = images.filter(image => 
+    image.name.toLowerCase().includes(search?.toLowerCase())
+  );
+
+  const imageItems = filteredImages.map(image => 
     <li
       key={image.id}
     >
@@ -26,7 +34,7 @@ export default function App() {
       <Sidebar />
       <div className='layout'>
         <header>
-          <SearchBar />
+          <SearchBar onSearch={setSearch}/>
           <AddPhotoButton />
         </header>
         <main>
