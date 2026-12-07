@@ -1,21 +1,18 @@
-export default function SearchBar( {onSearch} ) {
-    return(
-        <>  
-            <div className="user-input">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-search preview-icon"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
-                <input onChange={e => onSearch(e.target.value)} type="text" name="user-search" placeholder="Поиск по местам, странам, описаниям..." />
-            </div>
-            <form name="countryFilter">
-            <select name="country" id="country-select">
-                <option value="all">Все страны</option>
-                <option value="greece">Греция</option>
-                <option value="italy">Италия</option>
-                <option value="france">Франция</option>
-                <option value="maldives">Мальдивы</option>
-                <option value="usa">США</option>
-                <option value="japan">Япония</option>
-            </select>
-            </form>
-        </>
-    );
+export default function SearchBar({ search = '', onSearch = () => {}, country = 'all', onCountryChange = () => {}, countries = [] }) {
+  return (
+    <div className="search-controls">
+      <label className="search-field">
+        {/* <span aria-hidden="true">⌕</span> */}
+        <img src="/img/icons/search.svg" alt="" />
+        <input value={search} onChange={event => onSearch(event.target.value)} type="search" placeholder="Поиск по местам, странам, описаниям..." />
+      </label>
+      <label className="country-select">
+        <span className="visually-hidden">Фильтр по стране</span>
+        <select value={country} onChange={event => onCountryChange(event.target.value)}>
+          <option value="all">Все страны</option>
+          {countries.map(name => <option value={name} key={name}>{name}</option>)}
+        </select>
+      </label>
+    </div>
+  );
 }

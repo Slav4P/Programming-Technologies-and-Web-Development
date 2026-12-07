@@ -1,13 +1,16 @@
-export default function CategoryTabs() {
-    return(
-        <div className="category-group">
-            <button type="buton" className="category-btn">Все фото</button>
-            <button type="buton" className="category-btn">Европа</button>
-            <button type="buton" className="category-btn">Азия</button>
-            <button type="buton" className="category-btn">Америка</button>
-            <button type="buton" className="category-btn">Африка</button>
-            <button type="buton" className="category-btn">Океания</button>
-            <button type="buton" className="category-btn">Избранное</button>
-        </div>
-    );
-} 
+export default function CategoryTabs({ categories = [], counts = {}, activeCategory = 'all', onChange = () => {} }) {
+  return (
+    <div className="category-tabs" role="tablist" aria-label="Категории фотографий">
+      {categories.map(category => (
+        <button
+          key={category.id}
+          type="button"
+          role="tab"
+          aria-selected={activeCategory === category.id}
+          className={`category-tab ${activeCategory === category.id ? 'active' : ''}`}
+          onClick={() => onChange(category.id)}
+        >{category.label}<span>{counts[category.id] ?? 0}</span></button>
+      ))}
+    </div>
+  );
+}
