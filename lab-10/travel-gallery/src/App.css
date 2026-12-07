@@ -58,7 +58,18 @@ button { cursor: pointer; }
 }
 
 
-.app-shell { min-height: 100vh; display: flex; }
+.app-shell { min-height: 100vh;
+    width: 100%;
+    display: flex;
+    overflow-x: hidden; }
+
+.workspace { min-width: 0;
+    width: 100%;
+    max-width: 1700px;
+    flex: 1 1 auto;
+    margin: 0 auto;
+    padding: 24px 30px 36px; }
+    
 .sidebar { width: 238px; flex: 0 0 238px; min-height: 100vh; background: #10233f; color: #fff; padding: 27px 16px 20px; display: flex; flex-direction: column; }
 .brand { display: flex; align-items: center; gap: 11px; padding: 0 7px 38px; }
 .brand-mark { width: 39px; height: 39px; display: grid; place-items: center; border-radius: 12px; background: #2475ed; font-size: 21px; }
@@ -72,7 +83,6 @@ button { cursor: pointer; }
 .avatar { width: 34px; height: 34px; display: grid; place-items: center; border-radius: 50%; background: #e6efff; color: #2459a8; font-size: 11px; font-weight: 700; }
 .sidebar-profile b, .sidebar-profile span { display: block; font-size: 11px; }
 .sidebar-profile span { color: #9fb1cc; margin-top: 3px; }
-.workspace { min-width: 0; flex: 1; padding: 24px 30px 36px; }
 .topbar { display: flex; align-items: center; justify-content: space-between; gap: 18px; margin-bottom: 30px; }
 .search-controls { display: flex; gap: 12px; flex: 1; max-width: 760px; }
 .search-field, .country-select { height: 44px; display: flex; align-items: center; gap: 9px; background: #fff; border: 1px solid #e6ebf2; border-radius: 10px; padding: 0 13px; color: #71819a; }
