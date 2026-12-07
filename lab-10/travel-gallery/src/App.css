@@ -1,6 +1,18 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
 
-:root { font-family: 'DM Sans', sans-serif; color: #17243b; background: #f4f7fb; font-synthesis: none; }
+*, *::before, *::after {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    font-family: 'Inter', sans-serif;
+    color: #17243b;
+    background: #f4f7fb;
+    font-synthesis: none;
+}
+
 * { box-sizing: border-box; }
 body { margin: 0; min-width: 320px; }
 button, input, select { font: inherit; }
@@ -73,7 +85,7 @@ button { cursor: pointer; }
 .sidebar { width: 238px; flex: 0 0 238px; min-height: 100vh; background: #10233f; color: #fff; padding: 27px 16px 20px; display: flex; flex-direction: column; }
 .brand { display: flex; align-items: center; gap: 11px; padding: 0 7px 38px; }
 .brand-mark { width: 39px; height: 39px; display: grid; place-items: center; border-radius: 12px; background: #2475ed; font-size: 21px; }
-.brand h1 { font: 800 17px 'Manrope', sans-serif; margin: 0; }
+.brand h1 { font: 800 17px 'Inter', sans-serif; margin: 0; }
 .brand p { margin: 2px 0 0; color: #9fb1cc; font-size: 11px; }
 .sidebar-menu { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
 .menu-item { width: 100%; display: flex; align-items: center; gap: 13px; padding: 12px 13px; border: 0; border-radius: 9px; color: #c6d2e3; background: transparent; text-align: left; font-size: 13px; transition: .2s; }
@@ -90,7 +102,7 @@ button { cursor: pointer; }
 .search-field span { font-size: 23px; }
 .search-field input, .country-select select { width: 100%; border: 0; outline: 0; background: transparent; color: #26364f; font-size: 12px; }
 .country-select { width: 175px; }
-.add-photo-button, .submit-photo { border: 0; border-radius: 9px; background: #1768df; color: #fff; padding: 12px 17px; font-weight: 600; font-size: 12px; box-shadow: 0 5px 13px #1768df25; }
+.add-photo-button, .submit-photo { display: flex; align-items: center; border: 0; border-radius: 9px; background: #1768df; color: #fff; padding: 12px 17px; font-weight: 600; font-size: 12px; box-shadow: 0 5px 13px #1768df25; }
 .add-photo-button:hover, .submit-photo:hover { background: #0e56c0; }
 .add-photo-button span { font-size: 17px; margin-right: 5px; }
 .dashboard { display: grid; grid-template-columns: minmax(0, 1fr) 310px; gap: 25px; align-items: start; }
@@ -99,7 +111,7 @@ button { cursor: pointer; }
 .section-heading { margin: 3px 0 20px; }
 .eyebrow { color: #8a9ab1; font-size: 9px; letter-spacing: 1.3px; font-weight: 700; margin: 0 0 5px; }
 h2, h3, p { overflow-wrap: anywhere; }
-.section-heading h2 { margin: 0; font: 800 23px 'Manrope', sans-serif; }
+.section-heading h2 { margin: 0; font: 800 23px 'Inter', sans-serif; }
 .photo-total, .map-count { color: #8190a6; font-size: 11px; }
 .category-tabs { display: flex; gap: 7px; flex-wrap: wrap; margin-bottom: 20px; }
 .category-tab { border: 1px solid #e6ebf2; background: #fff; color: #60718a; border-radius: 8px; padding: 8px 10px; font-size: 11px; }
@@ -115,13 +127,13 @@ h2, h3, p { overflow-wrap: anywhere; }
 .favorite-button { position: absolute; top: 9px; right: 9px; width: 29px; height: 29px; border: 0; border-radius: 50%; background: #fff; color: #5f6f85; font-size: 19px; line-height: 1; box-shadow: 0 2px 8px #13294b22; }
 .favorite-button.is-favorite { color: #f04462; }
 .photo-info { padding: 9px 2px 0; }
-.photo-info h3 { margin: 0 0 4px; font: 700 13px 'Manrope', sans-serif; }
+.photo-info h3 { margin: 0 0 4px; font: 700 13px 'Inter', sans-serif; }
 .photo-info p, .photo-info time { color: #8593a7; font-size: 10px; margin: 0; }
 .photo-info time { display: block; margin-top: 4px; }
 .right-column { display: grid; gap: 20px; }
 .map-panel, .popular-panel { background: #fff; border: 1px solid #e9eef5; border-radius: 13px; padding: 15px; box-shadow: 0 5px 18px #203c6010; }
 .panel-heading { margin-bottom: 13px; }
-.panel-heading h3 { margin: 0; font: 700 14px 'Manrope', sans-serif; }
+.panel-heading h3 { margin: 0; font: 700 14px 'Inter', sans-serif; }
 .travel-map { width: 100%; height: 430px; border-radius: 9px; z-index: 1; }
 .map-hint, .muted { color: #8795a8; font-size: 10px; line-height: 1.5; margin: 10px 0 0; }
 .country-stat { width: 100%; display: grid; grid-template-columns: 75px 1fr 18px; align-items: center; gap: 9px; border: 0; background: transparent; padding: 9px 0; color: #45556d; text-align: left; font-size: 11px; }
@@ -134,7 +146,7 @@ h2, h3, p { overflow-wrap: anywhere; }
 .empty-state p { font-size: 11px; margin: 0; }
 .modal-backdrop { position: fixed; inset: 0; z-index: 1000; display: grid; place-items: center; padding: 18px; background: #0c1b31a8; }
 .photo-modal { width: min(100%, 520px); max-height: 92vh; overflow-y: auto; position: relative; padding: 27px; border-radius: 16px; background: #fff; box-shadow: 0 20px 70px #08172d44; }
-.photo-modal h2 { margin: 0 0 20px; font: 800 22px 'Manrope', sans-serif; }
+.photo-modal h2 { margin: 0 0 20px; font: 800 22px 'Inter', sans-serif; }
 .modal-close { position: absolute; top: 15px; right: 17px; border: 0; background: transparent; color: #7d8ba0; font-size: 27px; }
 .photo-modal form { display: grid; gap: 13px; }
 .photo-modal label { display: grid; gap: 6px; color: #52627a; font-size: 11px; font-weight: 600; }
