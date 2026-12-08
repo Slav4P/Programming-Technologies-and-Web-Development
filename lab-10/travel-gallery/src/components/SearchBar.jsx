@@ -2,7 +2,7 @@ export default function SearchBar({ search = '', onSearch = () => {}, country = 
   return (
     <div className="search-controls">
       <label className="search-field">
-        <img src="/img/icons/search.svg" alt="" />
+        <img src="img/icons/search.svg" alt="" />
         <input value={search} onChange={event => onSearch(event.target.value)} type="search" placeholder="Поиск по местам, странам, описаниям..." />
       </label>
       <label className="country-select">

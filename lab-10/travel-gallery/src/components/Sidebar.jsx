@@ -1,11 +1,11 @@
 
 const menuItems = [
-    { title: 'Галерея', icon: '/img/icons/gallery.svg' },
-    { title: 'Направления', icon: '/img/icons/map.svg' },
-    { title: 'Избранное', icon: '/img/icons/heart.svg' },
-    { title: 'Мои поездки', icon: '/img/icons/travel.svg' },
-    { title: 'Статистика', icon: '/img/icons/stats.svg' },
-    { title: 'Настройки', icon: '/img/icons/settings.svg' }
+    { title: 'Галерея', icon: 'img/icons/gallery.svg' },
+    { title: 'Направления', icon: 'img/icons/map.svg' },
+    { title: 'Избранное', icon: 'img/icons/heart.svg' },
+    { title: 'Мои поездки', icon: 'img/icons/travel.svg' },
+    { title: 'Статистика', icon: 'img/icons/stats.svg' },
+    { title: 'Настройки', icon: 'img/icons/settings.svg' }
 ];
 
 export default function Sidebar() {
