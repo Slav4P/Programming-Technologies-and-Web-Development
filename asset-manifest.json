@@ -1,15 +1,15 @@
 {
   "files": {
     "main.css": "/Programming-Technologies-and-Web-Development/static/css/main.7406fa2f.css",
-    "main.js": "/Programming-Technologies-and-Web-Development/static/js/main.87091177.js",
+    "main.js": "/Programming-Technologies-and-Web-Development/static/js/main.3200d07e.js",
     "static/js/845.c0edfc93.chunk.js": "/Programming-Technologies-and-Web-Development/static/js/845.c0edfc93.chunk.js",
     "index.html": "/Programming-Technologies-and-Web-Development/index.html",
     "main.7406fa2f.css.map": "/Programming-Technologies-and-Web-Development/static/css/main.7406fa2f.css.map",
-    "main.87091177.js.map": "/Programming-Technologies-and-Web-Development/static/js/main.87091177.js.map",
+    "main.3200d07e.js.map": "/Programming-Technologies-and-Web-Development/static/js/main.3200d07e.js.map",
     "845.c0edfc93.chunk.js.map": "/Programming-Technologies-and-Web-Development/static/js/845.c0edfc93.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.7406fa2f.css",
-    "static/js/main.87091177.js"
+    "static/js/main.3200d07e.js"
   ]
 }
