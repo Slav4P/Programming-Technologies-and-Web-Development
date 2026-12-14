@@ -4,6 +4,7 @@ const pool = new Pool({
     password: "root",
     host: "localhost",
     port: 5432,
+    database: "lab11"
 })
 
 module.exports = pool
