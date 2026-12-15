@@ -1,3 +1,5 @@
+-- TravelGallery database schema (PostgreSQL)
+
 CREATE TABLE IF NOT EXISTS trips (
     id SERIAL PRIMARY KEY,
     title VARCHAR(255) NOT NULL,
@@ -48,9 +50,10 @@ CREATE INDEX IF NOT EXISTS photos_place_id_idx ON photos(place_id);
 CREATE INDEX IF NOT EXISTS photos_category_id_idx ON photos(category_id);
 CREATE INDEX IF NOT EXISTS photos_favorite_idx ON photos(is_favorite);
 
-INSERT INTO categories (name, description) VALUES
-    ('Природа', 'Пейзажи, горы, озёра и природные объекты'),
-    ('Города', 'Улицы, площади и городские виды'),
-    ('Архитектура', 'Здания, памятники и архитектурные объекты'),
-    ('Еда', 'Национальная кухня и гастрономия')
+-- Начальные категории. Повторный запуск скрипта не создаёт дубликаты.
+INSERT INTO categories (name, icon, description) VALUES
+    ('Природа', '🌿', 'Пейзажи, горы, озёра и природные объекты'),
+    ('Города', '🏙️', 'Улицы, площади и городские виды'),
+    ('Архитектура', '🏛️', 'Здания, памятники и архитектурные объекты'),
+    ('Еда', '🍽️', 'Национальная кухня и гастрономия')
 ON CONFLICT (name) DO NOTHING;
