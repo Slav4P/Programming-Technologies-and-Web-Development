@@ -1,10 +1,15 @@
-const Pool = require('pg').Pool
-const pool = new Pool({
-    user: "postgres",
-    password: "root",
-    host: "localhost",
-    port: 5432,
-    database: "lab11"
-})
+const { Pool } = require('pg');
 
-module.exports = pool
+const pool = new Pool({
+  host: process.env.DB_HOST || 'localhost',
+  port: Number(process.env.DB_PORT) || 5432,
+  database: process.env.DB_NAME || 'lab11',
+  user: process.env.DB_USER || 'postgres',
+  password: process.env.DB_PASSWORD || '',
+});
+
+pool.on('error', (error) => {
+  console.error('Ошибка PostgreSQL pool:', error.message);
+});
+
+module.exports = pool;
