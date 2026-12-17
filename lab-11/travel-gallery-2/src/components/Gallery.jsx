@@ -1,7 +1,0 @@
-import { Heart, Image as ImageIcon, MoreHorizontal, Trash2 } from 'lucide-react';
-import { imageUrl } from '../services/api';
-export default function Gallery({ photos, loading, onFavorite, onDelete }) {
-  if(loading) return <div className="state-box">Загружаем фотографии...</div>;
-  if(!photos.length) return <div className="empty-state"><div className="empty-icon"><ImageIcon size={30}/></div><h3>Здесь пока нет фотографий</h3><p>Добавь первую фотографию, чтобы начать собирать свою коллекцию путешествий.</p></div>;
-  return <div className="gallery-grid">{photos.map(photo=><article className="photo-card" key={photo.id}><div className="photo-wrap"><img src={imageUrl(photo.image_url)} alt={photo.title} loading="lazy" onError={e=>{e.currentTarget.style.display='none';}}/><button className={`favorite-btn ${photo.is_favorite?'is-favorite':''}`} onClick={()=>onFavorite(photo)} title="В избранное"><Heart size={18} fill={photo.is_favorite?'currentColor':'none'}/></button><button className="delete-btn" onClick={()=>onDelete(photo)} title="Удалить"><Trash2 size={16}/></button></div><div className="photo-info"><div className="photo-title-row"><h3>{photo.title}</h3><MoreHorizontal size={17} className="muted-icon"/></div><p>{[photo.place_name,photo.city,photo.country].filter(Boolean).join(' · ') || photo.description || 'Путешествие'}</p><div className="photo-meta">{photo.category_name&&<span className="category-chip">{photo.category_name}</span>}{photo.photo_date&&<time>{new Date(photo.photo_date).toLocaleDateString('ru-RU')}</time>}</div></div></article>)}</div>;
-}

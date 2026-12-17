@@ -1,0 +1,13 @@
+{
+  "name": "travel-gallery-12",
+  "private": true,
+  "scripts": {
+    "build": "node build.cjs"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "lucide-react": "^0.468.0",
+    "esbuild": "^0.25.0"
+  }
+}
